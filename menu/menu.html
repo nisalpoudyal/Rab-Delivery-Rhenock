@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <div class="menu-container">
+        <h1>Food Menu</h1>
+        
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="fast-food">Fast Food</button>
+            <button class="filter-btn" data-filter="biryani">Biryani</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+        </div>
+
+        <div class="menu-grid">
+            <div class="menu-item" data-category="fast-food">
+                <img src="../photos/food.png" alt="Burger">
+                <h3>Burger</h3>
+                <p class="price">₹150</p>
+                <p class="desc">Delicious beef burger with cheese</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="menu-item" data-category="fast-food">
+                <img src="../photos/food.png" alt="Pizza">
+                <h3>Pizza</h3>
+                <p class="price">₹200</p>
+                <p class="desc">Cheese pizza with toppings</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+            <div class="menu-item" data-category="biryani">
+                <img src="../photos/food.png" alt="Chicken Biryani">
+                <h3>Chicken Biryani</h3>
+                <p class="price">₹250</p>
+                <p class="desc">Aromatic biryani with chicken</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="menu-item" data-category="biryani">
+                <img src="../photos/food.png" alt="Mutton Biryani">
+                <h3>Mutton Biryani</h3>
+                <p class="price">₹300</p>
+                <p class="desc">Tender mutton biryani</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="menu-item" data-category="dessert">
+                <img src="../photos/food.png" alt="Ice Cream">
+                <h3>Ice Cream</h3>
+                <p class="price">₹80</p>
+                <p class="desc">Creamy vanilla ice cream</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="menu-item" data-category="dessert">
+                <img src="../photos/food.png" alt="Cake">
+                <h3>Chocolate Cake</h3>
+                <p class="price">₹120</p>
+                <p class="desc">Fresh chocolate cake slice</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="menu.js"></script>
+</body>
+</html>
